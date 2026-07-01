@@ -1,5 +1,5 @@
 <?php
 
-include 'database/connect.php';
+include 'database/connection.php';
 
 echo "Database Connected Successfully!";

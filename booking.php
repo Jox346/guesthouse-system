@@ -1,6 +1,5 @@
 <?php
-include 'includes/header.php';
-include 'database/connect.php';
+include 'database/connection.php';
 
 $rooms = mysqli_query(
     $conn,
@@ -46,10 +45,10 @@ $rooms = mysqli_query(
         <br><br>
 
         <label>Check In</label><br>
-        <input type="date" name="check_in" required><br><br>
+        <input type="date" name="check_in_date" required><br><br>
 
         <label>Check Out</label><br>
-        <input type="date" name="check_out" required><br><br>
+        <input type="date" name="check_out_date" required><br><br>
 
         <button type="submit">
             Book Room

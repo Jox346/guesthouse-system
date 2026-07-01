@@ -1,5 +1,5 @@
 <?php
-include 'database/connect.php';
+include 'database/connection.php';
 
 $sql = "SELECT * FROM rooms";
 $result = $conn->query($sql);

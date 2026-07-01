@@ -1,6 +1,6 @@
 <?php
 
-include 'database/connect.php';
+include 'database/connection.php';
 
 // Retrieve the form data from the POST request
 $guest_name = $_POST['guest_name'];
